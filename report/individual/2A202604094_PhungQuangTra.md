@@ -137,7 +137,7 @@ Khi làm bài không gặp lỗi lớn. Để kiểm chứng M3, mình tái hi�
 
 ### Tự đánh giá theo docs/RUBRIC.md
 
-Chạy lại trên commit `hash`: core `10 passed`, edge `18 passed`, `FROZEN OK: 17/17`. Engine, test và dữ liệu giữ nguyên so với commit gốc.
+Chạy lại trên commit `f40ffd6`: core `10 passed`, edge `18 passed`, `FROZEN OK: 17/17`. Engine, test và dữ liệu giữ nguyên so với commit gốc.
 
 | CP | Hàm | Log test | Code | Điều kiện rubric → kết quả | Giải thích | Tự chấm |
 |---|---|---|---|---|---|---:|
